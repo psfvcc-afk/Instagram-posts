@@ -1,0 +1,149 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "type": "motivacional",
+      "caption": "✨ Acredite no seu potencial! Cada dia é uma nova oportunidade para crescer e evoluir. 💪\n\n#motivacao #crescimento #mindset #sucesso #inspiracao",
+      "image_url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 2,
+      "type": "dica",
+      "caption": "💡 Dica do dia: Organize sua manhã na noite anterior. Prepare a roupa, o café da manhã e sua lista de tarefas. Você ganhará 30 minutos extras! ⏰\n\n#produtividade #dicadodia #organizacao #lifestyle #dicas",
+      "image_url": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 3,
+      "type": "reflexao",
+      "caption": "🤔 'O sucesso não é final, o fracasso não é fatal: é a coragem de continuar que conta.' - Winston Churchill\n\nReflita sobre isso hoje! 💭\n\n#reflexao #frases #sabedoria #pensamentos #motivacao",
+      "image_url": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 4,
+      "type": "educativo",
+      "caption": "📚 Você sabia?\nLer apenas 15 minutos por dia pode aumentar significativamente seu vocabulário e conhecimento geral!\n\nQual foi o último livro que você leu? Conta aí nos comentários! 👇\n\n#educacao #leitura #conhecimento #livros #cultura",
+      "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 5,
+      "type": "saude",
+      "caption": "🍎 Dica de saúde: Beba um copo de água assim que acordar! Isso ajuda a reidratar o corpo após horas de sono e acelera o metabolismo.\n\nComece o dia hidratado! 💧\n\n#saude #agua #bemestar #saudavel #dicadesaude",
+      "image_url": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 6,
+      "type": "tecnologia",
+      "caption": "📱 Era digital: Você passa cerca de 7 horas por dia olhando para uma tela. Que tal fazer uma pausa de 20 minutos a cada 2 horas?\n\nSeus olhos agradecem! 👀\n\n#tecnologia #saudedigital #pausas #bemestar #dicatech",
+      "image_url": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 7,
+      "type": "weekend",
+      "caption": "🎉 Fim de semana chegando! Tempo de relaxar, se divertir e recarregar as energias para uma nova semana incrível! 🌟\n\nQuais são seus planos? Conta aí! 😊\n\n#fimdesemana #relax #energia #diversao #descanso",
+      "image_url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 8,
+      "type": "natureza",
+      "caption": "🌿 Conexão com a natureza: Passar pelo menos 20 minutos ao ar livre pode reduzir significativamente os níveis de stress.\n\nQue tal uma caminhada hoje? 🚶‍♀️\n\n#natureza #caminhada #stress #bemestar #aorlivre",
+      "image_url": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 9,
+      "type": "alimentacao",
+      "caption": "🥗 Alimentação consciente: Comer devagar e mastigar bem os alimentos melhora a digestão e aumenta a sensação de saciedade.\n\nExperimente hoje! 🍽️\n\n#alimentacao #nutricao #consciencia #saude #digestao",
+      "image_url": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 10,
+      "type": "trabalho",
+      "caption": "💼 Produtividade: A técnica Pomodoro (25 min trabalho + 5 min pausa) pode aumentar sua eficiência em até 40%!\n\nJá experimentou? ⏱️\n\n#produtividade #pomodoro #trabalho #eficiencia #foco",
+      "image_url": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 11,
+      "type": "criatividade",
+      "caption": "🎨 Criatividade em ação: Dedique 10 minutos por dia a uma atividade criativa. Desenhar, escrever ou tocar um instrumento estimula novas conexões neurais!\n\nQual é seu hobby criativo? 🖌️\n\n#criatividade #arte #hobby #neuroplasticidade #inspiracao",
+      "image_url": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 12,
+      "type": "relacionamentos",
+      "caption": "❤️ Relacionamentos saudáveis: Uma conversa de 10 minutos sem distrações pode fortalecer mais seus laços do que horas de convivência superficial.\n\nQuando foi a última vez que você realmente escutou alguém? 👂\n\n#relacionamentos #escuta #conexao #familia #amizade",
+      "image_url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 13,
+      "type": "sono",
+      "caption": "😴 Qualidade do sono: Desligar dispositivos eletrônicos 1 hora antes de dormir melhora a qualidade do sono em até 23%.\n\nExperimente esta noite! 📱➡️📚\n\n#sono #descanso #saude #qualidadedevida #higienedosono",
+      "image_url": "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 14,
+      "type": "gratidao",
+      "caption": "🙏 Gratidão transforma: Escrever 3 coisas pelas quais você é grato todos os dias pode aumentar sua felicidade em até 25%.\n\nCompartilhe uma gratidão sua nos comentários! 💝\n\n#gratidao #felicidade #positividade #bemestar #mindfulness",
+      "image_url": "https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 15,
+      "type": "exercicio",
+      "caption": "🏃‍♀️ Movimento é vida: Apenas 30 minutos de caminhada por dia podem reduzir o risco de doenças cardíacas em 35%.\n\nVamos nos mover mais! 💪\n\n#exercicio #caminhada #saude #movimento #vivaativa",
+      "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 16,
+      "type": "aprendizado",
+      "caption": "🧠 Nunca pare de aprender: Nosso cérebro continua criando novas conexões até os 90 anos! Aprender algo novo estimula a neuroplasticidade.\n\nO que você quer aprender hoje? 📖\n\n#aprendizado #cerebro #neuroplasticidade #educacao #crescimento",
+      "image_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 17,
+      "type": "meditacao",
+      "caption": "🧘‍♀️ Pausa para o presente: 5 minutos de respiração consciente podem reduzir a ansiedade e melhorar o foco.\n\nInspire... Expire... Agora você está no presente! 🌬️\n\n#meditacao #mindfulness #respiracao #presente #calma",
+      "image_url": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 18,
+      "type": "organizacao",
+      "caption": "📋 Organização mental: A regra dos 2 minutos - se algo leva menos de 2 minutos para fazer, faça agora!\n\nEssa simples regra pode mudar sua produtividade! ⚡\n\n#organizacao #produtividade #gestao #eficiencia #habitos",
+      "image_url": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 19,
+      "type": "inspiracao",
+      "caption": "⭐ Você é único: Em toda a história da humanidade, nunca existiu e nunca existirá alguém exatamente como você.\n\nCelebre sua singularidade! ✨\n\n#inspiracao #autoestima #unicidade #valor #motivacao",
+      "image_url": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    },
+    {
+      "id": 20,
+      "type": "objetivo",
+      "caption": "🎯 Foco nos objetivos: Pessoas que escrevem seus objetivos têm 42% mais chances de alcançá-los.\n\nJá escreveu os seus hoje? 📝\n\n#objetivos #metas #planejamento #sucesso #foco",
+      "image_url": "https://images.unsplash.com/photo-1484417894907-623942c8ee29?w=1080&h=1080&fit=crop&crop=center",
+      "active": true
+    }
+  ],
+  "settings": {
+    "total_posts": 20,
+    "rotation_enabled": true,
+    "last_updated": "2024-09-18"
+  }
+}
