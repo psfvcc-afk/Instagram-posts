@@ -1,0 +1,11 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "type": "motivacional",
+      "caption": "Teste de post",
+      "image_url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1080",
+      "active": true
+    }
+  ]
+}
